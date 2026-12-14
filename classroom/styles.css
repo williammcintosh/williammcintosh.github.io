@@ -1329,3 +1329,22 @@ main section[id],
     scroll-margin-top: 4rem;
   }
 }
+
+/* ---------- Learning at home: NCEA ---------- */
+.learning-ncea {
+  margin-top: 1.15rem;
+}
+
+.card--coral {
+  border-top-color: var(--coral);
+}
+
+.card--coral .card__icon {
+  background: var(--coral-soft);
+  color: var(--coral-deep);
+}
+
+.learning-ncea p {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+}
