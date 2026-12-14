@@ -1241,3 +1241,34 @@ footer p {
     display: none;
   }
 }
+
+/* ---------- Routines poster download ---------- */
+.poster-download {
+  margin: 2.5rem 0 0;
+  text-align: center;
+}
+
+.poster-download__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.poster-download__link:hover {
+  background: var(--teal);
+  transform: translateY(-2px);
+}
+
+.poster-download__link:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
