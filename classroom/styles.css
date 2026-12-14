@@ -1272,3 +1272,60 @@ footer p {
   outline: 3px solid var(--gold);
   outline-offset: 3px;
 }
+
+/* ---------- Critique fixes (Dec 2026) ---------- */
+.gloss {
+  margin: 0.2rem 0 0.6rem;
+  font-size: 0.98rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.routine .gloss {
+  margin: 0.1rem 0 0.4rem;
+  padding-left: 1.2rem;
+  padding-right: 1.2rem;
+  font-size: 0.95rem;
+}
+
+.routine h3 {
+  margin-top: 0.9rem;
+}
+
+.section--contact-top {
+  padding-top: 2.5rem;
+  padding-bottom: 0;
+}
+
+/* Keep anchored sections clear of the sticky jump menu */
+main section[id],
+.band[id],
+.phase-label[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+/* Mobile: jump menu stays on one swipeable row */
+@media (max-width: 900px) {
+  .toc nav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    padding: 0.6rem 1rem;
+    gap: 0.5rem;
+  }
+
+  .toc nav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  main section[id],
+  .band[id],
+  .phase-label[id] {
+    scroll-margin-top: 4rem;
+  }
+}
