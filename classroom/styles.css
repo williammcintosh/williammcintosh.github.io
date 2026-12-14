@@ -1348,3 +1348,25 @@ main section[id],
   margin: 0.5rem 0 0;
   color: var(--muted);
 }
+
+/* ---------- Two downloads side by side ---------- */
+.poster-download--pair {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem 1rem;
+}
+
+.poster-download--pair .poster-download__link {
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .poster-download--pair {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 22rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
