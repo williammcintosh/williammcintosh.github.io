@@ -1664,3 +1664,8 @@ h3.phase-label { font-family: var(--sans); }
 .wb-sources summary { font-size: 1.3rem; }
 .refs--plain li { padding-left: 0; text-indent: 0; }
 .refs--plain strong { color: var(--ink); }
+
+/* ---------- Workbook layout: video link (staged 27 Dec 2026) ---------- */
+a.wb-video__thumb { display: block; border-radius: 0.8rem; }
+a.wb-video__thumb:focus-visible, a.wb-video__link:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+a.wb-video__link:hover { filter: brightness(1.15); }
